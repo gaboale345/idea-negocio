@@ -1,0 +1,22 @@
+[project]
+name = "stratcanvas-ai-backend"
+version = "1.0.0"
+description = "Backend FastAPI para diagnóstico estratégico FODA y generación de Business Model Canvas"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W"]
+ignore = ["E501"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["config", "database", "exporters", "main", "models", "routers", "schemas", "services"]
